@@ -16,7 +16,7 @@ app.get('/register', (req,res)=>{
 app.post('/register', (req,res)=>{
     
     const {name,email,course}=req.body;
- res.send(`registration successful! your name is ${name} your email is ${email} and your course is ${course}`); 
+ res.send(``<h1>Registration Successful!</h1> <p>Name: ${name}</p> <p>Email: ${email}</p> <p>Course: ${course}</p>``); 
 });
 
 app.listen(3000, () => {
